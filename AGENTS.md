@@ -5,7 +5,7 @@ Matt Fuchs's GitHub profile README (`mfuchs22/mfuchs22`). GitHub renders `README
 ## Layout
 
 - `README.md`: the profile page.
-- `assets/`: images the README links to (`nextsession-banner.png`, `nextsession-app.jpg`, `job-board.jpg`).
+- `assets/`: images the README links to (`nextsession-banner.png`, `nextsession-app.jpg`, `majoring-in-magic-banner.png`, `majoring-in-magic-park-day.jpg`, `job-board.jpg`).
 
 ## Build, deploy, test
 

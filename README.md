@@ -28,7 +28,26 @@ Training plans assume a perfect week. Then life happens: a meeting runs over, a 
 
 ---
 
-## Also featured: Job Search Board
+## Majoring in Magic
+
+![Majoring in Magic. The advisor's plan, alive in the park.](assets/majoring-in-magic-banner.png)
+
+**The advisor's plan, alive in the park.** An iPhone app that runs a family's Walt Disney World day from the plan their travel advisor wrote.
+
+It shows one next step at a time, with the live wait, the walk and when it'll be done. When the day changes (a ride breaks down, a line runs long, the family falls behind) it says so in one line, in the advisor's voice, and offers the best swap. Rides check themselves off as the family walks out the exit, and the next stop sits on the lock screen. It ran its first real nine-day trip in November 2026, three weeks after the first commit.
+
+![A park day in Majoring in Magic: the day at a glance, the next step, a stop sheet and alerts](assets/majoring-in-magic-park-day.jpg)
+
+- **One next step, not a list of 30 rides.** Where to go now, the wait, the walk, the done-by time and who it's for.
+- **Speaks only when something changes.** Breakdowns, long waits, running late, Lightning Lane windows, weather, inside a daily alert budget.
+- **Re-plans by rules, and checks every move.** A validator checks hours, bookings, heights and time, and never drops a must-do on its own.
+- **Never touches Disney.** It links out to Disney's app, and its rule text comes from a table the advisor reviews.
+
+Built end to end: discovery, PRD, a design system in Paper, a native iPhone app (Expo, MapLibre, a SwiftUI Live Activity), Supabase with live waits polled every 5 minutes, and a rules engine shared by the phone, the web and the server. Screens show an invented family. The source is private.
+
+---
+
+## Job Search Board
 
 A one-screen command center for a senior job search: a daily routine finds and scores roles, and every pipeline move, person and to-do lives in one record.
 
